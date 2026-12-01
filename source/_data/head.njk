@@ -30,6 +30,12 @@
   'articleSection': ld_cats[0] or '',
   'keywords': ld_tags | join(', ')
 } | dump | safe }}</script>
+{%- set ld_crumbs = [{'@type': 'ListItem', 'position': 1, 'name': config.title, 'item': config.url + '/'}] %}
+{%- for c in page.categories.toArray() %}{%- if loop.first %}
+{%- set _ = ld_crumbs.push({'@type': 'ListItem', 'position': 2, 'name': c.name, 'item': c.permalink}) %}
+{%- endif %}{%- endfor %}
+{%- set _ = ld_crumbs.push({'@type': 'ListItem', 'position': ld_crumbs.length + 1, 'name': page.title, 'item': page.permalink}) %}
+<script type="application/ld+json">{{ {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': ld_crumbs} | dump | safe }}</script>
 {%- elif is_home and is_home() and not page.prev %}
 <script type="application/ld+json">{{ {
   '@context': 'https://schema.org',

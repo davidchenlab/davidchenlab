@@ -36,6 +36,7 @@ menu:
 
 social:
   E-Mail: mailto:davidchenlab@gmail.com || fa fa-envelope
+  RSS: /atom.xml || fa fa-rss
 
 footer:
   since: 2021
@@ -99,3 +100,7 @@ open_graph:
   options:
     image: https://res.cloudinary.com/dn6ricjvz/image/upload/c_fill,w_1200,h_630,q_auto/v1635302756/Fjallraven_pme9iv.jpg
     twitter_card: summary_large_image
+
+# Load Disqus only when the reader scrolls near the comments.
+comments:
+  lazyload: true

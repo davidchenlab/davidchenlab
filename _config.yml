@@ -162,3 +162,13 @@ neat_js:
 # hexo-renderer-marked: add loading="lazy" to post images (replaces NexT lazyload)
 marked:
   lazyload: true
+
+# Atom feed for feed readers
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  content: false
+  content_limit: 140
+  order_by: -date
+  autodiscovery: true
