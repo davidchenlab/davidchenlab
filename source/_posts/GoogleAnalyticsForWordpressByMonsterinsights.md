@@ -12,6 +12,8 @@ abbrlink: ca5b9589
 date: 2021-10-27 10:21:32
 ---
 <!--more-->
+> **更新說明（2026 年 12 月）**：本文第 3、4 步建立的「通用 Analytics」資源，Google 已於 2023 年 7 月停止處理資料，現在建立資源只能使用 GA4。MonsterInsights 外掛的安裝步驟仍可參考，但請改為建立 GA4 資源；也可以參考 [WordPress 用 Site Kit 串接 AdSense 教學](/posts/e0aa58e3/)，用 Google 官方的 Site Kit 外掛一次串接 Analytics 與 AdSense。
+
 這篇介紹GOOGLE ANALYTICS FOR WORDPRESS BY MONSTERINSIGHTS。
 
 ### Step by step

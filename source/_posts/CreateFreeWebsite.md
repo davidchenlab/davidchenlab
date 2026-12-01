@@ -12,6 +12,8 @@ abbrlink: 3661c38e
 date: 2021-10-24 19:30:56
 ---
 <!--more-->
+> **更新說明（2026 年 12 月）**：本文是 2021 年的操作紀錄，部分服務已經有變化：Freenom 已於 2023 年停止提供免費網域申請，000webhost 也已停止提供免費主機服務（實際狀況請以官方公告為準）。WordPress 搭配 Cloudflare 設定 DNS 的觀念仍然適用，但網域和主機需要改用其他服務。
+
 這篇介紹虛擬主機+WORDPRESS.ORG+FREENOM.COM+CLOUDFARE=架設網站。
 
 ### Step by step
