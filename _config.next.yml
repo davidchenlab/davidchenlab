@@ -46,19 +46,21 @@ symbols_count_time:
 
 font:
   enable: true
+  # System fonts only: no Google Fonts download. Chinese falls back to the theme CJK stack.
   global:
-    family: Lato
+    family: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial"
+    external: false
     size: 1.4
   title:
-    family: Lato
+    external: false
     size: 1.4
   headings:
-    family: Lato
+    external: false
     size: 1.4
   posts:
-    family: Lato
+    external: false
   codes:
-    family: Lato
+    external: false
 
 index_with_subtitle: true
 exturl: true
@@ -89,7 +91,7 @@ motion:
   enable: false
 
 pace:
-  enable: true
+  enable: false
 
 # Default share image (1200x630 JPG of the site background) for Facebook / LINE / X
 open_graph:
