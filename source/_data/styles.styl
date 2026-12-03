@@ -1,13 +1,58 @@
+// Background photo with a dark gradient on top so it doesn't glare behind text.
 body {
-      background:url(https://res.cloudinary.com/dn6ricjvz/image/upload/c_limit,w_1920,f_auto,q_auto/v1635302756/Fjallraven_pme9iv.jpg);
+      background:
+        linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .7)),
+        url(https://res.cloudinary.com/dn6ricjvz/image/upload/c_limit,w_1920,f_auto,q_auto/v1635302756/Fjallraven_pme9iv.jpg);
+      background-color: #1e1e1e;
       background-size: cover;
       background-repeat: no-repeat;
       background-attachment: local;
       background-position:center center;
 }
 
+// Soft off-white instead of pure white: easier on the eyes on a dark page.
 * {
-  color: White !important;
+  color: #e4e4e4 !important;
+}
+
+// Text that sits directly on the photo (site title, menu, post titles) gets a
+// subtle shadow so it stays legible over bright parts of the image.
+.site-meta, .site-nav, .post-header, .post-meta-container, .posts-expand .post-title {
+  text-shadow: 0 1px 4px rgba(0, 0, 0, .7);
+}
+
+// Reading panel: articles sit on a translucent dark card instead of the photo.
+.main-inner > .post-block,
+.main-inner .post-block,
+.main-inner > .comments,
+.main-inner > .pagination,
+.main-inner > .post-toc-wrap {
+  background: rgba(22, 22, 22, .82) !important;
+  border-radius: 10px;
+  padding: 24px 28px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 767px) {
+  .main-inner .post-block,
+  .main-inner > .comments,
+  .main-inner > .pagination {
+    padding: 18px 14px;
+    border-radius: 8px;
+  }
+}
+
+// Links inside articles: light blue so they stand out from body text.
+.post-body a, .related-posts a, .post-nav a {
+  color: #8cc8ff !important;
+}
+.post-body a:hover, .related-posts a:hover, .post-nav a:hover {
+  color: #b9ddff !important;
+}
+
+// Headings slightly brighter than body text for hierarchy.
+.post-body h1, .post-body h2, .post-body h3, .post-body h4 {
+  color: #f5f5f5 !important;
 }
 
 // All text is forced to white above, so light mode must use NexT's dark
