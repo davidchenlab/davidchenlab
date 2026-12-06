@@ -47,9 +47,10 @@ symbols_count_time:
 
 font:
   enable: true
-  # System fonts only: no Google Fonts download. Chinese falls back to the theme CJK stack.
+  # System fonts only: no Google Fonts download. Traditional Chinese fonts come
+  # before the theme's Simplified defaults (PingFang SC, Microsoft YaHei).
   global:
-    family: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial"
+    family: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC'"
     external: false
     size: 1.4
   title:
