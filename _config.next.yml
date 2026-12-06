@@ -106,10 +106,10 @@ open_graph:
 comments:
   lazyload: true
 
-# Per-post view counter, same Firebase project as davidchenblog.
-# Counts are keyed by post title in the shared "articles" collection
-# (the project's security rules only allow that collection).
+# Per-post view counter in the same Firebase project as davidchenblog, but in
+# its own "davidchenlab" collection so the two blogs never share counts.
+# The project's security rules allow reads and +1 writes only.
 firestore:
   enable: true
-  collection: articles
+  collection: davidchenlab
   projectId: hexo-net-visitors-counter
