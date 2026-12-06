@@ -104,3 +104,11 @@ open_graph:
 # Load Disqus only when the reader scrolls near the comments.
 comments:
   lazyload: true
+
+# Per-post view counter, same Firebase project as davidchenblog.
+# Counts are keyed by post title in the shared "articles" collection
+# (the project's security rules only allow that collection).
+firestore:
+  enable: true
+  collection: articles
+  projectId: hexo-net-visitors-counter
