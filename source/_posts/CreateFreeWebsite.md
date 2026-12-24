@@ -10,7 +10,7 @@ tags:
   - Cloudflare
 abbrlink: 3661c38e
 date: 2021-10-24 19:30:56
-updated: 2026-12-01 17:53:45
+updated: 2026-12-24 19:38:19
 ---
 <!--more-->
 > **更新說明（2026 年 12 月）**：本文是 2021 年的操作紀錄，部分服務已經有變化：Freenom 已於 2023 年停止提供免費網域申請，000webhost 也已停止提供免費主機服務（實際狀況請以官方公告為準）。WordPress 搭配 Cloudflare 設定 DNS 的觀念仍然適用，但網域和主機需要改用其他服務。
@@ -29,7 +29,7 @@ updated: 2026-12-01 17:53:45
 9. 000webhost後台 -> Tools -> Set Web Address -> Add Domain -> 填入剛申請的freenom.com Domain -> Park Domain
 10. 若開啟Domain出現 -> DNS_PROBE_FINISHED_NXDOMAIN -> cmd -> ipconfig/release 、 ipconfig/flushdns 、 ipconfig/renew
 11. 回到WordPress.org後台 -> 設定 -> 一般 -> WordPress 位址 (網址) 和 網站位址 (網址) -> 填入 `https://{domain}`
-12. HTTP to HTTPS -> 在 https://dash.cloudflare.com/sign-up 用第一步申請的Gamil註冊並登入
+12. HTTP to HTTPS -> 在 https://dash.cloudflare.com/sign-up 用第一步申請的Gamil註冊並登入（日後忘記帳號，可以看[找回 Cloudflare 舊帳號的方法](/posts/68e06b06/)）
 13. 點選右上角 Add site -> 將domain填入並點選Add site -> 若出現不是已註冊的網域時 -> 回freenom.com將設定改回Use default nameservers (Freenom Nameservers)
 14. Add Cloudflare’s nameservers -> 將兩個Cloudflare提供的NameServers填入 Use custom nameservers (enter below) 的 Nameserver 1 & 2
 15. 三個設定 Automatic HTTPS Rewrites (ON) -> Always Use HTTPS (ON) -> Auto Minify (都打勾) -> Brotli(ON) -> Finish

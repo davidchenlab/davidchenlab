@@ -85,3 +85,9 @@ body {
   --highlight-gutter-foreground: #e8e8e8;
   color-scheme: dark;
 }
+
+// AdSense marks a slot "unfilled" when it has no ad for it; without this the
+// empty slot keeps its height (about half a phone screen on the home page).
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}
