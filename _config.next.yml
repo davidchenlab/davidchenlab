@@ -8,7 +8,6 @@ minify: true
 
 custom_file_path:
   head: source/_data/head.njk
-  sidebar: source/_data/sidebar.njk
   postBodyEnd: source/_data/post-body-end.njk
   footer: source/_data/footer.njk
   style: source/_data/styles.styl
