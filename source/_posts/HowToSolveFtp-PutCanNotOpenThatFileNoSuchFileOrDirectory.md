@@ -15,7 +15,7 @@ updated: 2026-12-01 17:53:45
 <!--more-->
 > **更新說明（2026 年 12 月）**：本文的情境發生在 000webhost，這個免費主機服務已經停止（實際狀況請以官方公告為準）。不過錯誤原因是主機的 Inode（檔案數量）配額用完，其他有 Inode 限制的虛擬主機也可能出現同樣的錯誤，處理方式相同：刪除不用的外掛、佈景主題和檔案。
 
-這篇介紹How To Solve Ftp_Put() CanNot Open That File NoSuch File Or Directory。
+這篇介紹如何解決 ftp_put() cannot open that file: No such file or directory 錯誤。
 
 ### Reason & Solution
 Reason:用FTP上傳目錄至WordPress的Plugin，上傳到一半會出現Ftp_put(): Can’t Open That File: No Such File Or Directory.

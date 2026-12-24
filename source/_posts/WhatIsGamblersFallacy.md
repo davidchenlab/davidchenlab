@@ -9,7 +9,7 @@ abbrlink: 7d7b93d3
 date: 2021-12-02 09:57:33
 ---
 <!--more-->
-這篇介紹What Is Gambler's Fallacy。
+這篇介紹賭徒謬誤（Gambler's Fallacy）。
 
 ### Intro
 賭徒謬誤（The Gambler’s Fallacy）亦稱為蒙地卡羅謬誤（The Monte Carlo Fallacy），是一種機率謬誤，主張由於某事發生了很多次，因此接下來不太可能發生；或者由於某事很久沒發生，因此接下來很可能會發生。

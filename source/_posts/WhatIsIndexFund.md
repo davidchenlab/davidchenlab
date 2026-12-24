@@ -9,7 +9,7 @@ abbrlink: bea63895
 date: 2021-11-23 10:08:06
 ---
 <!--more-->
-這篇介紹What Is Index Fund。
+這篇介紹指數型基金（Index Fund）。
 
 ### Intro
 Index Fund 的中文名稱是指數型基金，是屬於被動管理的投資基金，從廣義上講，ETF（交易所交易基金）也屬於指數基金。

@@ -10,7 +10,7 @@ tags:
   - Psychology
 ---
 <!--more-->
-這篇介紹What Is Reward And Punishment Superresponse Tendency。
+這篇介紹獎勵和懲罰超級反應傾向（Reward and Punishment Superresponse Tendency）。
 
 ### Intro
 中文是獎勵和懲罰超級反應傾向

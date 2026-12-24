@@ -9,7 +9,7 @@ abbrlink: 9a26f59f
 date: 2023-03-01 11:31:31
 ---
 <!--more-->
-這篇介紹How To Set Charles Schwab Travel Notice。
+這篇介紹如何設定嘉信（Charles Schwab）的 Travel Notice。
 
 ### 出國需要使用Debit Card領當地貨幣
 需要先設定Travel Notice，來填寫出國的日期、國家。

@@ -9,7 +9,7 @@ abbrlink: 18eef1c0
 date: 2021-11-29 10:47:25
 ---
 <!--more-->
-這篇介紹What Is Creative Commons。
+這篇介紹創用 CC 授權（Creative Commons）。
 
 ### Intro
 Creative Commons license

@@ -10,7 +10,7 @@ abbrlink: d15c396c
 date: 2022-12-21 13:25:41
 ---
 <!--more-->
-這篇介紹How To Use Ledger With Metamask。
+這篇介紹如何把 Ledger 冷錢包連接到 MetaMask。
 
 ### 步驟
 - 先購買冷錢包Ledger

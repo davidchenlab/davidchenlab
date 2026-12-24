@@ -10,7 +10,7 @@ date: 2021-12-06 11:53:24
 updated: 2026-12-02 09:27:16
 ---
 <!--more-->
-這篇介紹What Is Cognitive Bias。
+這篇介紹認知偏誤（Cognitive Bias）。
 
 ### Intro
 認知偏誤（英語：Cognitive Bias ）或認知偏差、認知偏見是有特定模式的判斷偏差，主要是由於人們以根據主觀感受而非客觀資訊建立起主觀以為的社會現實所致。

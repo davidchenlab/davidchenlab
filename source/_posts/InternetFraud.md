@@ -11,7 +11,7 @@ date: 2022-01-03 11:49:16
 updated: 2026-12-02 09:27:16
 ---
 <!--more-->
-這篇介紹Internet Fraud。
+這篇介紹如何識破網路投資詐騙（Internet Fraud）。
 
 ### Intro
 近兩年不管在YouTube、Facebook、Instagram皆有打著高獲利低風險的投資廣告。很多在家就能日賺好幾千好幾萬的詐騙廣告充斥。

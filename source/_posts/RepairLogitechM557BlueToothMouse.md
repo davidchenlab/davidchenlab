@@ -9,7 +9,7 @@ abbrlink: beb6f7da
 date: 2021-11-26 09:57:46
 ---
 <!--more-->
-這篇介紹Repair Logitech M557 BlueTooth Mouse。
+這篇介紹羅技（Logitech）M557 藍牙滑鼠按鍵失靈的維修過程。
 
 ### Repair過程
 最近發現 2013年購入的 Logitech M557 Bluetooth Mouse 左右鍵點擊無法觸發動作

@@ -12,7 +12,7 @@ date: 2022-01-10 13:30:31
 updated: 2026-12-02 09:27:16
 ---
 <!--more-->
-這篇介紹Recommend Podcast For Read Book。
+這篇介紹適合用來挑書的讀書 Podcast。
 
 ### Intro
 當通勤時，不想繼續用眼力及想吸收一些有關書的資訊和知識時。

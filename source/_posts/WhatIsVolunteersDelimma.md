@@ -10,7 +10,7 @@ date: 2021-12-07 09:46:51
 updated: 2026-12-02 09:27:16
 ---
 <!--more-->
-這篇介紹What Is Volunteers Delimma。
+這篇介紹志願者困境（Volunteer's Dilemma）。
 
 ### Intro
 志願者困境的博弈模型是，有N個參與者，每人都面臨要麼犧牲自己小部分利益，要麼選擇搭便車。

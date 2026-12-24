@@ -9,7 +9,7 @@ abbrlink: d9c7d267
 date: 2022-11-15 15:38:51
 ---
 <!--more-->
-這篇介紹Upgrade Home Network From CHT。
+這篇介紹中華電信（CHT）家用光世代網路升級的流程。
 
 ### Process
 網路原規格
