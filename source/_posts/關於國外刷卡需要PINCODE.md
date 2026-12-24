@@ -7,6 +7,7 @@ tags:
   - CreditCard
 abbrlink: d6f0d53a
 date: 2023-03-07 12:52:27
+updated: 2026-11-26 16:36:13
 ---
 <!--more-->
 這篇介紹關於國外刷卡需要PINCODE。

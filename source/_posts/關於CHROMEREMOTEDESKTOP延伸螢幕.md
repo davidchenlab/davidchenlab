@@ -7,6 +7,7 @@ tags:
   - Software
 abbrlink: 8bd7e342
 date: 2021-11-27 09:09:20
+updated: 2026-11-26 16:36:13
 ---
 <!--more-->
 這篇介紹關於CHROME REMOTE DESKTOP 延伸螢幕。

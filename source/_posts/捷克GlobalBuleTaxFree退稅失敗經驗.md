@@ -8,6 +8,7 @@ tags:
   - GlobalBlue
 abbrlink: 1c574984
 date: 2024-08-16 21:01:00
+updated: 2026-12-02 09:04:46
 ---
 <!--more-->
 捷克 Global Bule Tax Free 退稅 失敗經驗

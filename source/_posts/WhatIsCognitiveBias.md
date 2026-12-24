@@ -7,6 +7,7 @@ tags:
   - Psychology
 abbrlink: 7e4207e0
 date: 2021-12-06 11:53:24
+updated: 2026-12-02 09:27:16
 ---
 <!--more-->
 這篇介紹What Is Cognitive Bias。

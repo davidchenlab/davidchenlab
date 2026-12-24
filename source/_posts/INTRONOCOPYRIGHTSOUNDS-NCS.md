@@ -7,6 +7,7 @@ tags:
   - Music
 abbrlink: cdcfcf86
 date: 2021-12-09 09:34:40
+updated: 2026-12-02 09:27:16
 ---
 <!--more-->
 這篇介紹NOCOPYRIGHTSOUNDS (NCS)。

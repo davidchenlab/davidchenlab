@@ -7,6 +7,7 @@ tags:
   - Ambassador
 abbrlink: '34099507'
 date: 2024-03-01 22:04:27
+updated: 2026-12-02 08:58:49
 ---
 <!--more-->
 國賓影城 A+卡 退卡流程

@@ -9,6 +9,7 @@ tags:
   - Recording Ratio
 abbrlink: e72128d8
 date: 2024-02-26 17:59:09
+updated: 2026-12-02 08:58:49
 ---
 <!--more-->
 How To Set VLC Player Scene Filter Recording Ratio

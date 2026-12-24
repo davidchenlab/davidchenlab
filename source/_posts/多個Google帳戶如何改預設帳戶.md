@@ -8,6 +8,7 @@ tags:
   - Chrome
 abbrlink: 68805c1b
 date: 2023-04-26 13:33:49
+updated: 2026-11-26 16:36:13
 ---
 <!--more-->
 這篇介紹多個Google帳戶 如何改預設帳戶。

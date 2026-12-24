@@ -7,6 +7,7 @@ tags:
   - Psychology
 abbrlink: cc66598a
 date: 2024-03-11 08:45:18
+updated: 2026-11-26 16:36:13
 ---
 <!--more-->
 What Is Reciprocation Tendency

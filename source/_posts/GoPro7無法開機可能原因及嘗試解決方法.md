@@ -7,6 +7,7 @@ tags:
   - GoPro7
 abbrlink: fff241af
 date: 2023-03-08 10:01:14
+updated: 2026-12-02 09:04:46
 ---
 <!--more-->
 這篇介紹關於GoPro7無法開機可能原因及嘗試解決方法。

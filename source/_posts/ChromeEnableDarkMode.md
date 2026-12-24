@@ -7,6 +7,7 @@ tags:
   - Chrome
 abbrlink: 82ad42ac
 date: 2021-11-02 10:32:36
+updated: 2026-11-26 16:36:13
 ---
 <!--more-->
 這篇介紹Chrome啟用DarkMode。

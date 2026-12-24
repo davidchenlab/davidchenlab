@@ -7,6 +7,7 @@ tags:
   - Psychology
 abbrlink: 35c94a6c
 date: 2024-03-15 08:49:33
+updated: 2026-11-26 16:36:13
 ---
 <!--more-->
 What Is Overoptimism Tendency

@@ -8,6 +8,7 @@ tags:
   - Bluetooth
 abbrlink: abc0d298
 date: 2022-11-08 13:40:07
+updated: 2026-11-26 16:36:13
 ---
 <!--more-->
 這篇介紹SENNHEISER HD4point5 BTNC Connect By Bluetooth。

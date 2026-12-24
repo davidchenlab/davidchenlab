@@ -8,6 +8,7 @@ tags:
   - Bluetooth
 abbrlink: 91fe3636
 date: 2026-03-14 12:14:04
+updated: 2026-11-26 16:36:13
 ---
 <!--more-->
 MacMini 藍芽滑鼠 每次重開機都要 手動連線原因

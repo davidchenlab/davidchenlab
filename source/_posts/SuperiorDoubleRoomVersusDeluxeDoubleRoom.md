@@ -8,6 +8,7 @@ tags:
   - Booking
 abbrlink: c07641d6
 date: 2023-12-26 14:04:36
+updated: 2026-12-02 09:27:16
 ---
 <!--more-->
 這篇介紹Superior Double Room Versus Deluxe Double Room。
