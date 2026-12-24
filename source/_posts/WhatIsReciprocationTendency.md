@@ -10,7 +10,7 @@ date: 2024-03-11 08:45:18
 updated: 2026-11-26 16:36:13
 ---
 <!--more-->
-What Is Reciprocation Tendency
+這篇介紹回饋傾向（Reciprocation Tendency）。
 
 Reciprocation Tendency
 -----------------------------------------------------------------------------------------------

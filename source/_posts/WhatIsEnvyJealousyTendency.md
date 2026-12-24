@@ -9,7 +9,7 @@ abbrlink: 1deb2030
 date: 2024-03-10 09:57:23
 ---
 <!--more-->
-What Is Envy Jealousy Tendency
+這篇介紹羨慕／嫉妒傾向（Envy/Jealousy Tendency）。
 
 Envy Jealousy Tendency
 -----------------------------------------------------------------------------------------------

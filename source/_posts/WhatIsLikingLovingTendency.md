@@ -9,7 +9,7 @@ abbrlink: 3a07f756
 date: 2024-03-04 13:53:33
 ---
 <!--more-->
-What Is Liking Loving Tendency
+這篇介紹喜歡／熱愛傾向（Liking/Loving Tendency）。
 
 Liking/Loving Tendency
 -----------------------------------------------------------------------------------------------

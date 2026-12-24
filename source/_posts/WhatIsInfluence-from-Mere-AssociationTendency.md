@@ -9,7 +9,7 @@ abbrlink: ba6f7102
 date: 2024-03-12 08:13:17
 ---
 <!--more-->
-What Is Influence from Mere Association Tendency
+這篇介紹單純聯想傾向（Influence from Mere Association Tendency）。
 
 Influence from Mere Association Tendency
 -----------------------------------------------------------------------------------------------

@@ -9,7 +9,7 @@ abbrlink: '91944538'
 date: 2024-03-19 08:13:45
 ---
 <!--more-->
-What Is Stress-Influence Tendency
+這篇介紹壓力影響傾向（Stress-Influence Tendency）。
 
 Stress-Influence Tendency
 -----------------------------------------------------------------------------------------------

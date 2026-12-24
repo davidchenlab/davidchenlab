@@ -9,7 +9,7 @@ abbrlink: 258a46e7
 date: 2024-03-18 08:55:28
 ---
 <!--more-->
-What Is Contrast-Misreaction Tendency
+這篇介紹對照誤導傾向（Contrast-Misreaction Tendency）。
 
 Contrast-Misreaction Tendency
 -----------------------------------------------------------------------------------------------

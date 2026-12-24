@@ -9,7 +9,7 @@ abbrlink: 58c9d08d
 date: 2024-03-23 09:51:35
 ---
 <!--more-->
-What Is Authority-Misinfluence Tendency
+這篇介紹權威誤導傾向（Authority-Misinfluence Tendency）。
 
 Authority-Misinfluence Tendency
 -----------------------------------------------------------------------------------------------

@@ -9,7 +9,7 @@ abbrlink: 9c6fd3c7
 date: 2024-03-08 10:03:56
 ---
 <!--more-->
-What Is Curiosity Tendency
+這篇介紹好奇心傾向（Curiosity Tendency）。
 
 Curiosity Tendency
 -----------------------------------------------------------------------------------------------

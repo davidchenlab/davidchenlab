@@ -9,7 +9,7 @@ abbrlink: 1e2efed1
 date: 2024-03-07 17:51:05
 ---
 <!--more-->
-What Is Inconsistency-Avoidance Tendency
+這篇介紹避免不一致性傾向（Inconsistency-Avoidance Tendency）。
 
 Inconsistency-Avoidance Tendency
 -----------------------------------------------------------------------------------------------

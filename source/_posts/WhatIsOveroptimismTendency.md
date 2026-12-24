@@ -10,7 +10,7 @@ date: 2024-03-15 08:49:33
 updated: 2026-11-26 16:36:13
 ---
 <!--more-->
-What Is Overoptimism Tendency
+這篇介紹過度樂觀傾向（Overoptimism Tendency）。
 
 Overoptimism Tendency
 -----------------------------------------------------------------------------------------------

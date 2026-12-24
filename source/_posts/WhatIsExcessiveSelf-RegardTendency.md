@@ -9,7 +9,7 @@ abbrlink: 7949ff03
 date: 2024-03-14 08:00:49
 ---
 <!--more-->
-What Is Excessive Self-Regard Tendency
+這篇介紹自視過高傾向（Excessive Self-Regard Tendency）。
 
 Excessive Self-Regard Tendency
 -----------------------------------------------------------------------------------------------

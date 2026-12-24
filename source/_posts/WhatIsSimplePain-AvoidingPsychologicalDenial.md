@@ -9,7 +9,7 @@ abbrlink: 116c993
 date: 2024-03-13 08:10:56
 ---
 <!--more-->
-What Is Simple Pain-Avoiding Psychological Denial Tendency
+這篇介紹避免痛苦的心理否認（Simple Pain-Avoiding Psychological Denial Tendency）。
 
 Simple Pain-Avoiding Psychological Denial Tendency
 -----------------------------------------------------------------------------------------------

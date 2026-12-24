@@ -9,7 +9,7 @@ abbrlink: c2f81164
 date: 2024-03-17 09:45:20
 ---
 <!--more-->
-What Is Social-Proof Tendency
+這篇介紹社會認同傾向（Social-Proof Tendency）。
 
 Social-Proof Tendency
 -----------------------------------------------------------------------------------------------

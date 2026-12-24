@@ -12,7 +12,7 @@ date: 2024-02-26 17:59:09
 updated: 2026-12-02 08:58:49
 ---
 <!--more-->
-How To Set VLC Player Scene Filter Recording Ratio
+這篇介紹如何設定 VLC 場景過濾器的 Recording Ratio。
 
 Process:
 -----------------------------------------------------------------------------------------------

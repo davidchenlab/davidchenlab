@@ -9,7 +9,7 @@ abbrlink: '81571416'
 date: 2024-03-06 08:08:21
 ---
 <!--more-->
-What Is Doubt-Avoidance Tendency
+這篇介紹避免懷疑傾向（Doubt-Avoidance Tendency）。
 
 Doubt-Avoidance Tendency
 -----------------------------------------------------------------------------------------------

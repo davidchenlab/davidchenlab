@@ -9,7 +9,7 @@ abbrlink: 2bdf425c
 date: 2024-03-05 07:33:50
 ---
 <!--more-->
-What Is Disliking Hating Tendency
+這篇介紹討厭／憎恨傾向（Disliking/Hating Tendency）。
 
 Disliking Hating Tendency
 -----------------------------------------------------------------------------------------------

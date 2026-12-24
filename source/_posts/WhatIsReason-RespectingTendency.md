@@ -9,7 +9,7 @@ abbrlink: d914076d
 date: 2024-03-24 08:47:25
 ---
 <!--more-->
-What Is Reason-Respecting Tendency
+這篇介紹重視理由傾向（Reason-Respecting Tendency）。
 
 Reason-Respecting Tendency
 -----------------------------------------------------------------------------------------------

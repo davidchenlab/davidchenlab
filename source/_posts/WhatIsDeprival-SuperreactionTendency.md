@@ -9,7 +9,7 @@ abbrlink: f63a7cda
 date: 2024-03-16 08:45:16
 ---
 <!--more-->
-What Is Deprival-Superreaction Tendency
+這篇介紹被剝奪超級反應傾向（Deprival-Superreaction Tendency）。
 
 Deprival-Superreaction Tendency
 -----------------------------------------------------------------------------------------------

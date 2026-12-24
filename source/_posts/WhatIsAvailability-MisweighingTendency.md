@@ -9,7 +9,7 @@ abbrlink: 4fbb1087
 date: 2024-03-20 23:32:44
 ---
 <!--more-->
-What Is Availability-Misweighing Tendency
+這篇介紹易取得性誤導傾向（Availability-Misweighing Tendency）。
 
 Availability-Misweighing Tendency
 -----------------------------------------------------------------------------------------------
