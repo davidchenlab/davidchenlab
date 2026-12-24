@@ -13,12 +13,9 @@ updated: 2026-11-26 16:36:13
 這篇介紹關於CHROME REMOTE DESKTOP 延伸螢幕。
 
 ### PC Versus Mobile
-```sh
-欲遠端的電腦有延伸螢幕，只有PC版使用Chrome Remote 
-Desktop遠端過去時可以選要檢視哪一個螢幕
+欲遠端的電腦有延伸螢幕，只有PC版使用Chrome Remote Desktop遠端過去時可以選要檢視哪一個螢幕
 
 手機版遠端過去只能看到延伸螢幕的畫面
-```
 
 ## 補充說明
 

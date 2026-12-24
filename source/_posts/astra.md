@@ -15,13 +15,9 @@ updated: 2026-11-26 16:21:53
 這篇介紹ASTRA佈景主題套用。
 
 ### How to use
-```sh
-1.安裝Starter Templates外掛
-
-2.點選see library -> 選擇想要的佈景主題
-
-3.安裝Elementor編輯器
-```
+1. 安裝Starter Templates外掛
+2. 點選see library -> 選擇想要的佈景主題
+3. 安裝Elementor編輯器
 
 ## 補充說明：完整步驟
 

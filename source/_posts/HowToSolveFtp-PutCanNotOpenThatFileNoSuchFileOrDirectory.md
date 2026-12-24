@@ -18,10 +18,8 @@ updated: 2026-12-01 17:53:45
 這篇介紹How To Solve Ftp_Put() CanNot Open That File NoSuch File Or Directory。
 
 ### Reason & Solution
-```sh
 Reason:用FTP上傳目錄至WordPress的Plugin，上傳到一半會出現Ftp_put(): Can’t Open That File: No Such File Or Directory.
 
 原因是000webhost的Dashboard中的Inode Usage Quota用到100%.
 
 解決方法:刪除用不到的Plugin、佈景主題以及文章…來降低數量
-```
