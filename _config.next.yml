@@ -113,3 +113,7 @@ firestore:
   enable: true
   collection: davidchenlab
   projectId: hexo-net-visitors-counter
+
+# Justified text stretches short lines on phones; desktop keeps the theme default.
+text_align:
+  mobile: left
