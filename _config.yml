@@ -135,7 +135,7 @@ nofollow:
   enable: true
   field: site
   exclude:  # 不加上 nofollow 的友情連結可以放在這邊。
-    - 'https://davidchenblog.com'
+    - 'davidchenblog.com'  # hostname only: the plugin compares hostnames, a full URL never matches
     - 'https://dtdivecenter.com'
     
 abbrlink:
